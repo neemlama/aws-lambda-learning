@@ -17,7 +17,7 @@ You upload a function, define what should trigger it, and Lambda handles everyth
 
 The Lambda execution flow is simple:
 
-![lambda execution flow](diagrams/lambda-execution-flow.webp)
+![lambda execution flow](/diagrams/lambda-execution-flow.webp)
 
 The entire process can take only few milliseconds depending on the workload.
 

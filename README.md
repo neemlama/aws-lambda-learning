@@ -8,19 +8,19 @@ This repository documents my journey learning AWS Lambda as part of my path towa
 
 ## 📚 Topics Covered
 
-- [ ] What is AWS Lambda?
-- [ ] Lambda Execution Lifecycle
-- [ ] Event Object
-- [ ] Context Object
-- [ ] Handler Functions
-- [ ] Environment Variables
-- [ ] IAM Execution Roles
-- [ ] API Gateway Integration
-- [ ] DynamoDB Integration
-- [ ] Error Handling
-- [ ] CloudWatch Logs
-- [ ] Layers
-- [ ] Lambda URLs
+- What is AWS Lambda?
+- Lambda Execution Lifecycle
+- Event Object
+- Context Object
+- Handler Functions
+- Environment Variables
+- IAM Execution Roles
+- API Gateway Integration
+- DynamoDB Integration
+- Error Handling
+- CloudWatch Logs
+- Layers
+- Lambda URLs
 
 ## 📁 Repository Structure
 
