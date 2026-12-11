@@ -4,7 +4,7 @@
 
 ## 🎯 Goal
 
-This repository documents my journey learning AWS Lambda as part of my path toward becoming a Cloud Engineer, DevOps Engineer, and DevSecOps Engineer.
+This repository documents my journey learning AWS Lambda as part of my path toward becoming a Cloud Engineer and DevOps Engineer.
 
 ## 📚 Topics Covered
 
